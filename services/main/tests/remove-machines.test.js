@@ -157,6 +157,35 @@ test('k8s: without machines to remove the count is changed as before', async () 
   assert.strictEqual(empty.removal, undefined)
 })
 
+test('k8s: a count refused because the controller changed meanwhile is written again on it', async () => {
+  // Kubernetes wrote the status: the count is written on the controller read again
+  const status = buildK8s({ controllerChanges: [controller => { controller.status = { observedGeneration: 2 } }] })
+  const controller = await status.k8s.updateControllerReplicas('default', 'objects', 2, coordinates)
+
+  assert.strictEqual(controller.replicas, 2)
+  assert.deepStrictEqual(status.requests.map(request => request.method), ['GET', 'PUT', 'GET', 'PUT'])
+  assert.deepStrictEqual(status.controller.status, { observedGeneration: 2 })
+
+  // Deployed again meanwhile, with the same count: the new template is kept, not replaced by the one first read
+  const deployed = buildK8s({ controllerChanges: [controller => { controller.spec.template = { image: 'v2' } }] })
+  await deployed.k8s.updateControllerReplicas('default', 'objects', 2, coordinates)
+
+  assert.deepStrictEqual(deployed.controller.spec, { replicas: 2, selector: { matchLabels: { app: 'objects' } }, template: { image: 'v2' } })
+
+  // Scaled by somebody else meanwhile: their count stays, and the refusal goes to the caller
+  const scaled = buildK8s({ controllerChanges: [controller => { controller.spec.replicas = 9 }] })
+  await assert.rejects(scaled.k8s.updateControllerReplicas('default', 'objects', 2, coordinates), { statusCode: 409 })
+
+  assert.strictEqual(scaled.controller.spec.replicas, 9)
+  assert.deepStrictEqual(scaled.requests.map(request => request.method), ['GET', 'PUT', 'GET'])
+
+  // Refused at every attempt: the refusal goes to the caller after five
+  const refused = buildK8s({ failWrite: true })
+  await assert.rejects(refused.k8s.updateControllerReplicas('default', 'objects', 2, coordinates), { statusCode: 409 })
+
+  assert.strictEqual(controllerWrites(refused.requests).length, 5)
+})
+
 test('k8s: the pods to remove get the lowest deletion cost before the count is lowered', async () => {
   const { k8s, requests } = buildK8s({ pods: [pod('a'), pod('b'), pod('c', marked)] })
   const controller = await k8s.updateControllerReplicas('default', 'objects', 2, coordinates, ['b', 'gone'])
@@ -329,8 +358,10 @@ test('k8s: the count is written alone, on the controller which was read', async 
   await assert.rejects(recreated.k8s.updateControllerReplicas('default', 'objects', 2, coordinates, ['a']), { statusCode: 409 })
   assert.strictEqual(recreated.controller.spec.replicas, 3)
 
-  // A request which names no machine, on a controller with no marked pod, is the single write it always was
-  await assert.rejects(buildK8s({ controllerChanges: [status] }).k8s.updateControllerReplicas('default', 'objects', 2, coordinates), { statusCode: 409 })
+  // A request which names no machine, on a controller with no marked pod, is written again too
+  const plain = buildK8s({ controllerChanges: [status] })
+  assert.strictEqual((await plain.k8s.updateControllerReplicas('default', 'objects', 2, coordinates)).replicas, 2)
+  assert.strictEqual(controllerWrites(plain.requests).length, 2)
 })
 
 test('k8s: a pod changed while it is written is read again and decided again', async () => {

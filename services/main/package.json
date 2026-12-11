@@ -31,7 +31,7 @@
     "@aws-sdk/client-servicediscovery": "^3.1091.0",
     "@fastify/autoload": "^6.0.2",
     "@fastify/deepmerge": "^4.0.0",
-    "@fastify/error": "^4.0.0",
+    "@fastify/error": "^5.0.0",
     "@fastify/sensible": "^6.0.1",
     "@platformatic/service": "^3.54.0",
     "ajv": "^8.17.1",
