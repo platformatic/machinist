@@ -46,8 +46,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       '@fastify/error':
-        specifier: ^4.0.0
-        version: 4.2.0
+        specifier: ^5.0.0
+        version: 5.0.0
       '@fastify/sensible':
         specifier: ^6.0.1
         version: 6.0.4
@@ -346,6 +346,9 @@ packages:
 
   '@fastify/error@4.2.0':
     resolution: {integrity: sha512-RSo3sVDXfHskiBZKBPRgnQTtIqpi/7zhJOEmAxCiBcM7d0uwdGdxLlsCaLzGs8v8NnxIRlfG0N51p5yFaOentQ==}
+
+  '@fastify/error@5.0.0':
+    resolution: {integrity: sha512-f4/7r4hRbG3rh8a5psj+li3JqwNMRSz4DXpEFqCXGaftdoC8pKUB1lZrg7jfyLikf29fzln41udh9IiIWZ6V7Q==}
 
   '@fastify/fast-json-stringify-compiler@5.0.3':
     resolution: {integrity: sha512-uik7yYHkLr6fxd8hJSZ8c+xF4WafPK+XzneQDPU+D10r5X19GW8lJcom2YijX2+qtFF1ENJlHXKFM9ouXNJYgQ==}
@@ -3515,6 +3518,8 @@ snapshots:
   '@fastify/deepmerge@4.0.0': {}
 
   '@fastify/error@4.2.0': {}
+
+  '@fastify/error@5.0.0': {}
 
   '@fastify/fast-json-stringify-compiler@5.0.3':
     dependencies:
