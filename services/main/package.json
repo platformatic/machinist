@@ -30,7 +30,7 @@
     "@aws-sdk/client-secrets-manager": "^3.1091.0",
     "@aws-sdk/client-servicediscovery": "^3.1091.0",
     "@fastify/autoload": "^6.0.2",
-    "@fastify/deepmerge": "^3.0.0",
+    "@fastify/deepmerge": "^4.0.0",
     "@fastify/error": "^4.0.0",
     "@fastify/sensible": "^6.0.1",
     "@platformatic/service": "^3.54.0",
