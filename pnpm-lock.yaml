@@ -43,8 +43,8 @@ importers:
         specifier: ^6.0.2
         version: 6.3.1
       '@fastify/deepmerge':
-        specifier: ^3.0.0
-        version: 3.2.1
+        specifier: ^4.0.0
+        version: 4.0.0
       '@fastify/error':
         specifier: ^4.0.0
         version: 4.2.0
@@ -341,8 +341,8 @@ packages:
   '@fastify/deepmerge@2.0.2':
     resolution: {integrity: sha512-3wuLdX5iiiYeZWP6bQrjqhrcvBIf0NHbQH1Ur1WbHvoiuTYUEItgygea3zs8aHpiitn0lOB8gX20u1qO+FDm7Q==}
 
-  '@fastify/deepmerge@3.2.1':
-    resolution: {integrity: sha512-N5Oqvltoa2r9z1tbx4xjky0oRR60v+T47Ic4J1ukoVQcptLOrIdRnCSdTGmOmajZuHVKlTnfcmrjyqsGEW1ztA==}
+  '@fastify/deepmerge@4.0.0':
+    resolution: {integrity: sha512-lf0PHCEbBvnPO25Rc11y/Gq4kWiYit8m4giZWeUjcEJqTB8UN4o0MsXv6BfPjx5+3VfE8hKpJjmTynyl4V8xAg==}
 
   '@fastify/error@4.2.0':
     resolution: {integrity: sha512-RSo3sVDXfHskiBZKBPRgnQTtIqpi/7zhJOEmAxCiBcM7d0uwdGdxLlsCaLzGs8v8NnxIRlfG0N51p5yFaOentQ==}
@@ -3512,7 +3512,7 @@ snapshots:
 
   '@fastify/deepmerge@2.0.2': {}
 
-  '@fastify/deepmerge@3.2.1': {}
+  '@fastify/deepmerge@4.0.0': {}
 
   '@fastify/error@4.2.0': {}
 
