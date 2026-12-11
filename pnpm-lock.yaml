@@ -26,19 +26,19 @@ importers:
     dependencies:
       '@aws-sdk/client-ecs':
         specifier: ^3.1035.0
-        version: 3.1188.0
+        version: 3.1189.0
       '@aws-sdk/client-elastic-load-balancing-v2':
         specifier: ^3.1106.0
-        version: 3.1188.0
+        version: 3.1189.0
       '@aws-sdk/client-resource-groups-tagging-api':
         specifier: ^3.1035.0
-        version: 3.1188.0
+        version: 3.1189.0
       '@aws-sdk/client-secrets-manager':
         specifier: ^3.1091.0
-        version: 3.1188.0
+        version: 3.1189.0
       '@aws-sdk/client-servicediscovery':
         specifier: ^3.1091.0
-        version: 3.1188.0
+        version: 3.1189.0
       '@fastify/autoload':
         specifier: ^6.0.2
         version: 6.6.0
@@ -78,7 +78,7 @@ importers:
     devDependencies:
       '@aws-sdk/client-ec2':
         specifier: ^3.1091.0
-        version: 3.1188.0
+        version: 3.1189.0
       aws-sdk-client-mock:
         specifier: ^4.1.0
         version: 4.1.0
@@ -87,7 +87,7 @@ importers:
         version: 1.0.1
       fastify:
         specifier: ^5.6.1
-        version: 5.12.8
+        version: 5.12.9
       snazzy:
         specifier: ^9.0.0
         version: 9.0.0
@@ -112,28 +112,28 @@ packages:
   '@actions/io@2.0.0':
     resolution: {integrity: sha512-Jv33IN09XLO+0HS79aaODsvIRyduiF7NY/F6LYeK5oeUmrsz7aFdRphQjFoESF4jS7lMauDOttKALcpapVDIAg==}
 
-  '@aws-sdk/client-ec2@3.1188.0':
-    resolution: {integrity: sha512-e913p+AO0vT7oaIzMQkSFYRhPSkscTBFlanUcfqR2cYIEtMCQ9GP0FLJOZfCEHMM3CsOeHGbOxfz3LsLJgzPbw==}
+  '@aws-sdk/client-ec2@3.1189.0':
+    resolution: {integrity: sha512-ts2jJSTnY2evgmvEW3Cp8MIWkt23dXXdQRnrEdMCuUuZtCUuAHxsD7NhwoaQ5KXEInrvl6bTXP1pQuxZrLPlRw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-ecs@3.1188.0':
-    resolution: {integrity: sha512-8+JzhuLqlDgG6Ete1/rNIIRsJhaQdQfvcG9sFYPCMjxErucVfIHXWmvmEs/QYVHR6nECJLTQPOx8XTXHBSNN+g==}
+  '@aws-sdk/client-ecs@3.1189.0':
+    resolution: {integrity: sha512-FXsRU9dTWkKvJK8g8j40vtXqCPFNkDTR5lX7Jy8TiKt2nmdriNQZOiTIhAZ6fh0wL7SUh4UqwcVxL3hnLRuMEA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-elastic-load-balancing-v2@3.1188.0':
-    resolution: {integrity: sha512-AXwiHSbNPwZfJPEycFcU/dzgoEs5ADd3bipWHFbwRUdNXEDAmOmMgv4fuAjTQ/GdewhRqA3ZzqcA89oc6Mzj+A==}
+  '@aws-sdk/client-elastic-load-balancing-v2@3.1189.0':
+    resolution: {integrity: sha512-J6UvlCTPHRjZX8ygS+julT0gb25qJDv1JoVyPYsbkRkqNqLybipFgzqBl9tccP9EpRnRHNkxZO5Mjfc25o/8fQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-resource-groups-tagging-api@3.1188.0':
-    resolution: {integrity: sha512-Uyz1UsoSSCE+4CYk4m7OXStv7DiUdTDQl6ozxBRMp7VbIgKhMtECW4WUJEikvBFqEy5GJxas8OAP7X7OGfL2zg==}
+  '@aws-sdk/client-resource-groups-tagging-api@3.1189.0':
+    resolution: {integrity: sha512-Gpb/EcANlHPdNenvkPOWJG1pEnNVkpW6kc5s8zoJqrbtOfkIjQbD14UI+HqlC/WPVWsbnaDjhuLevHctUwGx6g==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-secrets-manager@3.1188.0':
-    resolution: {integrity: sha512-FyEQC7aisxroDo0+KtpSkL+NS7nKZEQSuyobd+pMPN4QfN+EahQM3hb5NyXQUCJJqW7Ijxa6Du6dufzLXDzc0Q==}
+  '@aws-sdk/client-secrets-manager@3.1189.0':
+    resolution: {integrity: sha512-x+qSnW0TNKvb6ELX1wROGFELAtEiaf7xKcWbUbceF6ZFSEOP9yczxgmZlB00JUuW8J+5dAOnQfbep2BAr3LrEg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-servicediscovery@3.1188.0':
-    resolution: {integrity: sha512-VjeRePVowdxEPUK1bsrP1islYSw5Gy3Qx4A8SDSscm25li1lbVR76LhTsUcd8k5a6AKFP0ajocIGv3WWpt/c9A==}
+  '@aws-sdk/client-servicediscovery@3.1189.0':
+    resolution: {integrity: sha512-6gWwxSqTvx6XtkZjSIgt4/k0sYa2qLTFq9qJL6rjuuQvi59Sv7tqnr6uEP/1q65fGJNjjpKkvS+IxEvhH7D5jQ==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.4':
@@ -1379,6 +1379,9 @@ packages:
 
   fastify@5.12.8:
     resolution: {integrity: sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==}
+
+  fastify@5.12.9:
+    resolution: {integrity: sha512-xyRcl5HTE58OhsiIVJv6spliW8tS8dRkBTrty6C39fFzFE2yx3hh1GFlEajmBTMzI9GPaPRw5M2p6iKy4c9PZg==}
 
   fastparallel@2.4.1:
     resolution: {integrity: sha512-qUmhxPgNHmvRjZKBFUNI0oZuuH9OlSIOXmJ98lhKPxMZZ7zS/Fi0wRHOihDSz0R1YiIOjxzOY4bq65YTcdBi2Q==}
@@ -2760,7 +2763,7 @@ snapshots:
 
   '@actions/io@2.0.0': {}
 
-  '@aws-sdk/client-ec2@3.1188.0':
+  '@aws-sdk/client-ec2@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -2772,7 +2775,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-ecs@3.1188.0':
+  '@aws-sdk/client-ecs@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -2783,7 +2786,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-elastic-load-balancing-v2@3.1188.0':
+  '@aws-sdk/client-elastic-load-balancing-v2@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -2794,7 +2797,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-resource-groups-tagging-api@3.1188.0':
+  '@aws-sdk/client-resource-groups-tagging-api@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -2805,7 +2808,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-secrets-manager@3.1188.0':
+  '@aws-sdk/client-secrets-manager@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -2816,7 +2819,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-servicediscovery@3.1188.0':
+  '@aws-sdk/client-servicediscovery@3.1189.0':
     dependencies:
       '@aws-sdk/core': 3.981.4
       '@aws-sdk/credential-provider-node': 3.972.102
@@ -4603,6 +4606,24 @@ snapshots:
   fastify-plugin@6.0.1: {}
 
   fastify@5.12.8:
+    dependencies:
+      '@fastify/ajv-compiler': 4.0.9
+      '@fastify/error': 4.3.0
+      '@fastify/fast-json-stringify-compiler': 5.2.0
+      '@fastify/proxy-addr': 5.1.3
+      abstract-logging: 2.0.1
+      avvio: 9.3.1
+      fast-json-stringify: 7.4.1
+      find-my-way: 9.10.2
+      light-my-request: 6.8.1
+      pino: 10.4.0
+      process-warning: 5.1.1
+      rfdc: 1.4.1
+      secure-json-parse: 4.1.1
+      semver: 7.8.6
+      toad-cache: 3.7.4
+
+  fastify@5.12.9:
     dependencies:
       '@fastify/ajv-compiler': 4.0.9
       '@fastify/error': 4.3.0
