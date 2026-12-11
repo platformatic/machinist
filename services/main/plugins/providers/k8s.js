@@ -292,12 +292,7 @@ class K8s {
         spec: { replicas: replicaCount }
       })
     } else {
-      state.raw.spec.replicas = replicaCount
-      updated = await this.apiClient.request(controllerPath, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(state.raw)
-      })
+      updated = await this.#replaceReplicas(controllerPath, state.raw, replicaCount)
     }
 
     const controller = {
@@ -312,6 +307,35 @@ class K8s {
     }
 
     return controller
+  }
+
+  // Writes the count of a controller by replacing it, as it was read. Kubernetes writes the controller often, with its
+  // status, and the write is then refused: it is made again on the controller read again, never on the one first
+  // read, which would bring back what changed meanwhile, as long as it is the same one, by UID, with the same count.
+  // One deleted and created again under the same name, or scaled by somebody else meanwhile, is not written: the
+  // refusal goes to the caller.
+  async #replaceReplicas (controllerPath, raw, replicaCount) {
+    let current = raw
+
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await this.apiClient.request(controllerPath, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ ...current, spec: { ...current.spec, replicas: replicaCount } })
+        })
+      } catch (err) {
+        if (err.statusCode !== 409 || attempt >= WRITE_ATTEMPTS - 1) {
+          throw err
+        }
+
+        current = await this.apiClient.request(controllerPath)
+
+        if (current.metadata?.uid !== raw.metadata?.uid || current.spec?.replicas !== raw.spec?.replicas) {
+          throw err
+        }
+      }
+    }
   }
 
   // Writes some fields of a controller, on the version of it which was read. Kubernetes writes the controller often,
