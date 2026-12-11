@@ -1,15 +1,38 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:base"
+    "config:recommended"
   ],
   "rangeStrategy": "update-lockfile",
-  "prHourlyLimit": 10,
+  "prHourlyLimit": 1,
+  "minimumReleaseAge": "1 day",
+  "internalChecksFilter": "strict",
   "packageRules": [
     {
-      "groupName": "Safe automerge",
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest"]
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "pin",
+        "digest"
+      ],
+      "automerge": true
+    },
+    {
+      "groupName": "Platformatic packages",
+      "matchPackageNames": [
+        "@platformatic/*"
+      ],
+      "minimumReleaseAge": null
     }
   ],
-  "lockFileMaintenance": { "enabled": true }
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "minimumReleaseAge": null
+  },
+  "timezone": "Europe/Rome",
+  "schedule": [
+    "* 0-6 * * 6,0"
+  ],
+  "rebaseWhen": "conflicted"
 }

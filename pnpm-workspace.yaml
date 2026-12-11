@@ -3,3 +3,5 @@ packages:
   - 'services/*'
 allowBuilds:
   protobufjs: true
+minimumReleaseAgeExclude:
+  - '@platformatic/*'
