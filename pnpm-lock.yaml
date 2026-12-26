@@ -26,19 +26,19 @@ importers:
     dependencies:
       '@aws-sdk/client-ecs':
         specifier: ^3.1035.0
-        version: 3.1194.0
+        version: 3.1197.0
       '@aws-sdk/client-elastic-load-balancing-v2':
         specifier: ^3.1106.0
-        version: 3.1194.0
+        version: 3.1197.0
       '@aws-sdk/client-resource-groups-tagging-api':
         specifier: ^3.1035.0
-        version: 3.1194.0
+        version: 3.1197.0
       '@aws-sdk/client-secrets-manager':
         specifier: ^3.1091.0
-        version: 3.1194.0
+        version: 3.1197.0
       '@aws-sdk/client-servicediscovery':
         specifier: ^3.1091.0
-        version: 3.1194.0
+        version: 3.1197.0
       '@fastify/autoload':
         specifier: ^6.0.2
         version: 6.6.0
@@ -78,7 +78,7 @@ importers:
     devDependencies:
       '@aws-sdk/client-ec2':
         specifier: ^3.1091.0
-        version: 3.1194.0
+        version: 3.1197.0
       aws-sdk-client-mock:
         specifier: ^4.1.0
         version: 4.1.0
@@ -112,28 +112,28 @@ packages:
   '@actions/io@2.0.0':
     resolution: {integrity: sha512-Jv33IN09XLO+0HS79aaODsvIRyduiF7NY/F6LYeK5oeUmrsz7aFdRphQjFoESF4jS7lMauDOttKALcpapVDIAg==}
 
-  '@aws-sdk/client-ec2@3.1194.0':
-    resolution: {integrity: sha512-6D89jBaZzSF/sFdytjDfZmceqFLJRndgi0mmH4Y5f+vWIWvcmND07qydWwTdllP0sdZW4acL82muzcC0WcJ45g==}
+  '@aws-sdk/client-ec2@3.1197.0':
+    resolution: {integrity: sha512-PPyrn/XoTGWcOUWXii9+XwstCwaRaZbKw3levrSAfn6c0yGrenZk1Lxz4UrkAwmy5NZSbHyEiGWxnykstG/Atw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-ecs@3.1194.0':
-    resolution: {integrity: sha512-jdswih5e/LmMbI+AERdGW4d8x8c241EIY33NjDzRZSwWLCuHESPWWcwi3z9eWxZDGwR/ZRI99IJGHn1KrC7ojA==}
+  '@aws-sdk/client-ecs@3.1197.0':
+    resolution: {integrity: sha512-taI+PjO/1xY6J4Cs/kxlH8l+z8X85ezZL0Mh0DL/Y0gM60Mk7gpMB8wCyMOs6RBTQKFA/u++pvNCsjLja65wkA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-elastic-load-balancing-v2@3.1194.0':
-    resolution: {integrity: sha512-j0NQYP0TKzzSpwxW96FGiRwT/1NtNEc2epbl6LxMc42UcK27XOec8lmaVgdIvipSHIc21wBqrEhQKuGHdnLogQ==}
+  '@aws-sdk/client-elastic-load-balancing-v2@3.1197.0':
+    resolution: {integrity: sha512-7ZB2DYxL4FLqkvWq/QQYl07MrahnekXBwqChDVYjLDIezP22q/ZDFfHnhYNwidiUDxgVuqESawSsPVUxj2JYDQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-resource-groups-tagging-api@3.1194.0':
-    resolution: {integrity: sha512-3lN0rnnFaUKOf36JsDgUrGgS3RptvsmyOqM1HRGlUZ6HUQDYJr/eLYhqLRFjUWR+shM3repXIwKHCfd/zSCSNw==}
+  '@aws-sdk/client-resource-groups-tagging-api@3.1197.0':
+    resolution: {integrity: sha512-Gg4bt8sFkB8o5PLfVuFpzEO5rjXMF3GDeUiIV19mTrOVS4154LE6RBctNe5cdd5CNWxI/S5nZzjT2eHQnTyEcw==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-secrets-manager@3.1194.0':
-    resolution: {integrity: sha512-APsr1SoL9zfCjDe7epLFq1dh7kOFuf2uQ3qO78ZvVdVOMkv+GhKa9yOXbdkzlG+Sv40sTYG5zMfAj/TODTDVig==}
+  '@aws-sdk/client-secrets-manager@3.1197.0':
+    resolution: {integrity: sha512-IG4YfacX0lwxrymvCIgciTyL2ehAzKqEtiiEH5ln7/cVbGP9sOGUZaecEABOkdyDtfB0QFgjBkzyylQoBppsRA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-servicediscovery@3.1194.0':
-    resolution: {integrity: sha512-yJM+qZI+UihAEy/9JWoBUza9bPsnogyWPmn7XEobpsW3dfWvlQ4sLKA1YilpMlZpSwr2XfIigGkS1GrYKkxzMQ==}
+  '@aws-sdk/client-servicediscovery@3.1197.0':
+    resolution: {integrity: sha512-D49eGjbBxKfkQs/NymTdYYMhgX8G91vOTZg5J9UtgvIeX4CT8hnLpnynXemRp94HzZCJKmxLmjt0mtSVthPiJA==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.982.2':
@@ -2760,7 +2760,7 @@ snapshots:
 
   '@actions/io@2.0.0': {}
 
-  '@aws-sdk/client-ec2@3.1194.0':
+  '@aws-sdk/client-ec2@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -2772,7 +2772,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-ecs@3.1194.0':
+  '@aws-sdk/client-ecs@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -2783,7 +2783,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-elastic-load-balancing-v2@3.1194.0':
+  '@aws-sdk/client-elastic-load-balancing-v2@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -2794,7 +2794,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-resource-groups-tagging-api@3.1194.0':
+  '@aws-sdk/client-resource-groups-tagging-api@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -2805,7 +2805,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-secrets-manager@3.1194.0':
+  '@aws-sdk/client-secrets-manager@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
@@ -2816,7 +2816,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-servicediscovery@3.1194.0':
+  '@aws-sdk/client-servicediscovery@3.1197.0':
     dependencies:
       '@aws-sdk/core': 3.982.2
       '@aws-sdk/credential-provider-node': 3.973.2
